@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowSync — 让知识自然流动的个人知识管理系统</title>
+  <meta name="description" content="FlowSync 是一个极简、智能的个人知识管理工具。零门槛捕获灵感，AI 自动关联记忆，让你的知识像水一样自然流动。" />
+  <link rel="stylesheet" href="landing.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body data-theme="dark">
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">F</span>
+        <span class="logo-text">FlowSync</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#features" class="nav-link">功能</a>
+        <a href="#how-it-works" class="nav-link">工作原理</a>
+        <a href="#architecture" class="nav-link">技术架构</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-theme" id="btnTheme" title="切换主题">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <a href="app.html" class="btn-nav-cta">开始使用</a>
+        <button class="btn-menu" id="btnMenu" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge fade-up">
+        <span class="badge-dot"></span>
+        本地优先 · AI 驱动 · 极简高效
+      </div>
+      <h1 class="hero-title fade-up" style="--delay: 0.1s">
+        让知识像水一样<br/><span class="text-gradient">自然流动</span>
+      </h1>
+      <p class="hero-desc fade-up" style="--delay: 0.2s">
+        FlowSync 是你的个人知识管理伙伴。零门槛捕获灵感碎片，AI 自动关联记忆，<br/>
+        让散落的想法汇聚成河，构建真正属于你的第二大脑。
+      </p>
+      <div class="hero-actions fade-up" style="--delay: 0.3s">
+        <a href="app.html" class="btn-primary-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          立即体验
+        </a>
+      </div>
+      <div class="hero-stats fade-up" style="--delay: 0.4s">
+        <div class="stat">
+          <span class="stat-number" data-count="6">0</span>
+          <span class="stat-label">核心能力</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="12">0</span>
+          <span class="stat-label">智能功能</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">&lt;1</span>
+          <span class="stat-label">元/月成本</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">数据自主</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual fade-up" style="--delay: 0.5s">
+      <div class="browser-mockup">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="browser-url">flowsync.app</div>
+        </div>
+        <div class="browser-body">
+          <img src="预览图.png" class="browser-screenshot" alt="FlowSync 应用预览" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="story" id="story">
+    <div class="container">
+      <div class="story-content fade-up">
+        <div class="story-icon">💭</div>
+        <h2 class="section-title">为什么做 FlowSync？</h2>
+        <div class="story-text">
+          <p>
+            你有没有过这样的体验？
+          </p>
+          <p>
+            刷到一篇好文章，收藏了，然后再也没打开过。突然有个灵感冒出来，想记下来，但打开笔记软件需要选文件夹、选标签、选格式……算了，灵感已经跑了。
+          </p>
+          <p>
+            三个月前看过的一段话，现在写东西正好能用，但怎么也想不起来在哪了。
+          </p>
+          <p>
+            <strong>FlowSync 就是为了解决这些问题而生的。</strong>
+          </p>
+          <p>
+            我们相信：好的知识管理工具应该像呼吸一样自然——<em>输入零门槛，关联全自动，回忆有温度。</em>
+          </p>
+          <p>
+            说人话就是：<strong>随手记、自动连、想起来。</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">核心能力</div>
+        <h2 class="section-title">6 个让你爱上 FlowSync 的理由</h2>
+        <p class="section-desc">每一个功能都在回答同一个问题——如何让知识管理变得更简单</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-up" style="--delay: 0s">
+          <div class="feature-icon">⚡</div>
+          <h3 class="feature-title">零摩擦捕获</h3>
+          <p class="feature-desc">Lightning Bar 随时唤起，输入文字、粘贴链接、拖入图片，一键保存。灵感来了就记，不需要任何准备工作。</p>
+        </div>
+        <div class="feature-card fade-up" style="--delay: 0.08s">
+          <div class="feature-icon">🧠</div>
+          <h3 class="feature-title">AI 自动关联</h3>
+          <p class="feature-desc">每次点击一张卡片，AI 自动扫描你的知识库，找到语义相关的记忆碎片。你忘了的，它帮你记着。</p>
+        </div>
+        <div class="feature-card fade-up" style="--delay: 0.16s">
+          <div class="feature-icon">🔗</div>
+          <h3 class="feature-title">双向链接</h3>
+          <p class="feature-desc">用 [[双向链接]] 连接你的想法。知识不是线性的，它应该像网络一样生长，像神经突触一样自由连接。</p>
+        </div>
+        <div class="feature-card fade-up" style="--delay: 0.24s">
+          <div class="feature-icon">📊</div>
+          <h3 class="feature-title">知识图谱</h3>
+          <p class="feature-desc">可视化你的知识网络，看见想法之间的隐藏联系。每一个节点都是一个灵感，每一条线都是一次思维跃迁。</p>
+        </div>
+        <div class="feature-card fade-up" style="--delay: 0.32s">
+          <div class="feature-icon">🌙</div>
+          <h3 class="feature-title">极致体验</h3>
+          <p class="feature-desc">明暗主题一键切换，流畅动画，响应式设计。无论你在电脑前还是地铁上，体验始终如一。</p>
+        </div>
+        <div class="feature-card fade-up" style="--delay: 0.40s">
+          <div class="feature-icon">🔒</div>
+          <h3 class="feature-title">数据自主</h3>
+          <p class="feature-desc">所有数据本地存储，一键导出 Markdown 和 JSON。你的知识永远在你手里，不依赖任何云服务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">工作原理</div>
+        <h2 class="section-title">三步构建你的第二大脑</h2>
+        <p class="section-desc">不需要复杂的设置，不需要学习新语法，说人话就行</p>
+      </div>
+      <div class="steps">
+        <div class="step fade-up" style="--delay: 0s">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">捕获 · Capture</h3>
+            <p class="step-desc">看到好内容？有了新想法？直接在 Lightning Bar 输入。支持纯文本、Markdown、链接粘贴。不需要分类，不需要标签，先记下来再说。</p>
+            <div class="step-tags">
+              <span>⚡ 一键保存</span>
+              <span>📝 Markdown</span>
+              <span>🔗 链接解析</span>
+            </div>
+          </div>
+        </div>
+        <div class="step fade-up" style="--delay: 0.1s">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 class="step-title">连接 · Connect</h3>
+            <p class="step-desc">AI 自动分析每张卡片的语义，发现与已有知识的隐藏关联。你也可以手动添加 [[双向链接]] 和标签，让知识网络更加丰富。</p>
+            <div class="step-tags">
+              <span>🧠 语义分析</span>
+              <span>🔗 双向链接</span>
+              <span>🏷️ 智能标签</span>
+            </div>
+          </div>
+        </div>
+        <div class="step fade-up" style="--delay: 0.2s">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">回忆 · Recall</h3>
+            <p class="step-desc">需要找东西？全文搜索秒级响应。点击任意卡片，AI 自动推荐相关记忆。知识图谱让你一眼看清全局。再也不会"我记得看过但找不到了"。</p>
+            <div class="step-tags">
+              <span>🔍 全文搜索</span>
+              <span>💡 智能推荐</span>
+              <span>📊 知识图谱</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture Section -->
+  <section class="architecture" id="architecture">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-badge">技术架构</div>
+        <h2 class="section-title">简洁而不简单</h2>
+        <p class="section-desc">纯前端架构，零后端依赖，开箱即用</p>
+      </div>
+      <div class="arch-diagram fade-up">
+        <div class="arch-layer">
+          <div class="arch-title">输入层</div>
+          <div class="arch-items">
+            <div class="arch-item">
+              <div class="arch-item-icon">⌨️</div>
+              <div class="arch-item-name">Lightning Bar</div>
+              <div class="arch-item-desc">文本 / Markdown / URL</div>
+            </div>
+            <div class="arch-item">
+              <div class="arch-item-icon">🖱️</div>
+              <div class="arch-item-name">拖拽交互</div>
+              <div class="arch-item-desc">卡片拖放管理</div>
+            </div>
+            <div class="arch-item">
+              <div class="arch-item-icon">⌘</div>
+              <div class="arch-item-name">快捷键</div>
+              <div class="arch-item-desc">Cmd+K 全局搜索</div>
+            </div>
+          </div>
+        </div>
+        <div class="arch-arrow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-title">核心引擎</div>
+          <div class="arch-items">
+            <div class="arch-item highlight">
+              <div class="arch-item-icon">🧠</div>
+              <div class="arch-item-name">AI 关联引擎</div>
+              <div class="arch-item-desc">标签匹配 + 语义相似度 + 链接分析</div>
+            </div>
+            <div class="arch-item highlight">
+              <div class="arch-item-icon">📊</div>
+              <div class="arch-item-name">知识图谱</div>
+              <div class="arch-item-desc">Canvas 实时渲染</div>
+            </div>
+          </div>
+        </div>
+        <div class="arch-arrow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-title">存储层</div>
+          <div class="arch-items">
+            <div class="arch-item">
+              <div class="arch-item-icon">💾</div>
+              <div class="arch-item-name">LocalStorage</div>
+              <div class="arch-item-desc">浏览器本地存储</div>
+            </div>
+            <div class="arch-item">
+              <div class="arch-item-icon">📤</div>
+              <div class="arch-item-name">导出系统</div>
+              <div class="arch-item-desc">Markdown + JSON</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-stack fade-up">
+        <div class="tech-title">技术栈</div>
+        <div class="tech-items">
+          <div class="tech-item">
+            <span class="tech-icon">🟨</span>
+            <span>Vanilla JS</span>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon">🎨</span>
+            <span>CSS Variables</span>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon">📐</span>
+            <span>Canvas API</span>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon">💾</span>
+            <span>LocalStorage</span>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon">📱</span>
+            <span>Responsive</span>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon">🌗</span>
+            <span>Dark Mode</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <div class="cta-content fade-up">
+        <h2 class="cta-title">开始构建你的<span class="text-gradient">第二大脑</span></h2>
+        <p class="cta-desc">你的知识，你的数据，你做主。</p>
+        <div class="cta-actions">
+          <a href="app.html" class="btn-primary-lg">
+            立即体验 →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">F</span>
+            <span class="logo-text">FlowSync</span>
+          </div>
+          <p class="footer-tagline">让知识自然流动</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>产品</h4>
+            <a href="#features">功能特性</a>
+            <a href="#how-it-works">工作原理</a>
+          </div>
+          <div class="footer-col">
+            <h4>资源</h4>
+            <a href="#">更新日志</a>
+            <a href="#">帮助文档</a>
+          </div>
+          <div class="footer-col">
+            <h4>社区</h4>
+            <a href="#">反馈建议</a>
+            <a href="#">参与贡献</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 FlowSync · 用 ❤️ 和 AI 构建</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="landing.js"></script>
+</body>
+</html>
